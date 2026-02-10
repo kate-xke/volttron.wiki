@@ -8,8 +8,6 @@
 ## Context and Scope
 
 ### Background
-**Sponsor:** U.S. Department of Energy
-
 VOLTTRON is an open-source platform for building energy management. The Home Assistant Driver currently supports write access for only **lights** (state/brightness) and **thermostats** (state/temperature). This limitation restricts VOLTTRON's utility in comprehensive building automation scenarios.
 
 ### Problem
