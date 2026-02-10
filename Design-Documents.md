@@ -1,5 +1,3 @@
-# Writing Design Documents
-
 ## 1. Scenario
 
 Your team has already been tasked with the Epic backlog item, which extends the HomeAssistant (HA) Driver to support write-access functionality to unsupported devices. Currently, the HA driver only supports two devices.
