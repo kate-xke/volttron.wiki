@@ -5,12 +5,6 @@
 
 ---
 
-## Title
-
-Extending Write Access Functionality in VOLTTRON Home Assistant Driver for Additional Device Types
-
----
-
 ## Context and Scope
 
 ### Background
