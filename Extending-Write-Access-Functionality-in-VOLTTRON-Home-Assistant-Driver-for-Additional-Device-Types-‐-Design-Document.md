@@ -78,8 +78,8 @@ Home Assistant API
 3. **Abstract Handler Base**: Common interface (`execute_command()`, `validate_parameters()`, `get_supported_commands()`)
 4. **Concrete Handlers**:
    - Light (existing, refactored)
-   - Switch (new - on/off/toggle)
-   - Fan (new - on/off/speed/oscillate)
+   - Switch (new - on/off)
+   - Fan (new - on/off/speed)
    - Cover (optional - open/close/position)
 
 ### Configuration Example
